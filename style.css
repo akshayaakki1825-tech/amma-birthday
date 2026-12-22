@@ -1,0 +1,804 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(
+        to right,
+        #ffe4ec,
+        #fff0f5,
+        #ffd6e7
+    );
+
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 40px 0;
+}
+
+
+.container {
+    margin: 0 auto;
+    text-align: center;
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    width: 90%;
+    max-width: 550px;
+    box-shadow: 0 5px 25px pink;
+}
+
+h1 {
+    color: #d63384;
+    margin-bottom: 25px;
+}
+
+.flower {
+    font-size: 50px;
+    margin: 20px;
+}
+
+p {
+    color: #8b4565;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+button {
+    background: #e75480;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c72c65;
+}
+
+h2 {
+    color: #d63384;
+    margin-top: 25px;
+}
+
+/* Falling flowers and hearts */
+
+.hearts {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+}
+
+.falling {
+    position: absolute;
+    top: -30px;
+    animation: fall 6s linear forwards;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-30px) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.cake-section {
+    margin-top: 45px;
+    text-align: center;
+}
+
+.cake {
+    margin: 35px auto;
+    position: relative;
+    width: 200px;
+}
+
+.cake-top {
+    background: #ffb6c9;
+    height: 35px;
+    width: 180px;
+    border-radius: 50%;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+}
+
+.cake-middle {
+    background: #e987ad;
+    height: 45px;
+    width: 180px;
+    margin: -10px auto 0;
+    border-radius: 10px;
+}
+
+.cake-bottom {
+    background: #d65d91;
+    height: 35px;
+    width: 200px;
+    margin: -5px auto 0;
+    border-radius: 10px 10px 15px 15px;
+}
+
+.candles {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    position: relative;
+    z-index: 3;
+    height: 45px;
+}
+
+.candle {
+    width: 9px;
+    height: 38px;
+    background: #fff;
+    border: 1px solid #e5a2ba;
+    border-radius: 3px;
+}
+
+.flame {
+    width: 13px;
+    height: 19px;
+    background: orange;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    margin: -20px 0 0 -2px;
+    animation: glow 0.5s infinite alternate;
+}
+
+@keyframes glow {
+    from { opacity: 0.7; }
+    to {
+        opacity: 1;
+        box-shadow: 0 0 12px orange;
+    }
+}
+
+.flame.off {
+    display: none;
+}
+
+#wish {
+    color: #d63384;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* FIX BIRTHDAY WEBSITE LAYOUT */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 40px auto;
+}
+
+/* PHOTO GALLERY FIX */
+
+.gallery-section {
+    width: 100%;
+    max-width: 100%;
+    margin: 60px auto 30px;
+    text-align: center;
+}
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.photo-card {
+    min-width: 0;
+    width: 100%;
+    overflow: hidden;
+}
+
+
+.photo-card img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 450px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 10px;
+}
+
+
+@media (max-width: 600px) {
+    .photo-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+#musicBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: linear-gradient(135deg, #ff69b4, #ff1493);
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 20, 147, 0.4);
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+#musicBtn:hover {
+    transform: scale(1.1);
+}
+#musicBtn {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    padding: 0;
+    font-size: 25px;
+    background: linear-gradient(135deg, #ff69b4, #ff1493);
+    color: white;
+    border: 3px solid white;
+    box-shadow: 0 0 20px rgba(255, 20, 147, 0.5);
+}
+
+#musicBtn.playing {
+    animation: spinMusic 3s linear infinite;
+}
+
+@keyframes spinMusic {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+#welcomeScreen {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #ffe0ef, #e8d5ff);
+    padding: 20px;
+}
+
+.welcome-card {
+    background: white;
+    color: #913963;
+    text-align: center;
+    padding: 32px 24px;
+    border-radius: 24px;
+    box-shadow: 0 10px 35px #b65b8a33;
+    max-width: 420px;
+}
+
+.welcome-icon {
+    font-size: 60px;
+}
+
+#openSurprise {
+    background: #d93683;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 24px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.confetti-piece {
+    position: fixed;
+    top: -40px;
+    font-size: 25px;
+    z-index: 10000;
+    pointer-events: none;
+    animation: confettiFall 4s linear forwards;
+}
+
+@keyframes confettiFall {
+    from {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+.letter-section {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+#letterBtn {
+    background: #e75480;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 25px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#birthdayLetter {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 25px;
+    background: #fff5f8;
+    color: #84304d;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #e8a6bb;
+    line-height: 1.8;
+}
+.letter-section,
+.cake-section {
+    width: 100%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#birthdayLetter {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    box-sizing: border-box;
+    text-align: center;
+    line-height: 1.8;
+}
+@media screen and (max-width: 768px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding: 15px;
+    }
+
+    .gallery-section,
+    .letter-section,
+    .cake-section {
+        width: 100%;
+        max-width: 100%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .photo-gallery {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .photo-card img {
+        width: 100%;
+        height: auto;
+        border-radius: 15px;
+    }
+
+    #birthdayLetter {
+        width: 100%;
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    #musicBtn {
+        bottom: 15px;
+        right: 15px;
+        width: 50px;
+        height: 50px;
+    }
+
+    .welcome-card {
+        width: 90%;
+        padding: 20px;
+    }
+}
+.gallery-section {
+    width: 100%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    justify-items: center;
+}
+
+.photo-card {
+    width: 100%;
+    min-width: 0;
+    text-align: center;
+}
+
+.photo-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+}
+
+@media (max-width: 600px) {
+    .photo-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-section {
+        padding: 12px;
+    }
+}
+.countdown-section {
+    text-align: center;
+    padding: 25px;
+    color: #c23870;
+}
+
+#countdown {
+    font-size: 24px;
+    font-weight: bold;
+    background: #fff0f6;
+    padding: 20px;
+    border-radius: 20px;
+}
+.memory-slideshow {
+    text-align: center;
+    padding: 25px 15px;
+    color: #c23870;
+}
+
+#memoryPhoto {
+    width: 100%;
+    max-width: 350px;
+    height: 400px;
+    object-fit: contain;
+    border-radius: 20px;
+    background: #fff0f6;
+    box-shadow: 0 5px 20px #e8a6bb;
+}
+
+.slide-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.slide-buttons button {
+    background: #e75480;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+.container > * {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.gallery-section,
+.memory-slideshow,
+.countdown-section,
+.letter-section,
+.cake-section {
+    width: 100%;
+    margin: 20px auto;
+    box-sizing: border-box;
+}
+
+#birthdayLetter {
+    width: 100%;
+    max-width: 600px;
+    box-sizing: border-box;
+}
+
+#memoryPhoto {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    max-height: 400px;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .photo-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+.gift-section {
+    text-align: center;
+    padding: 30px 20px;
+    color: #c23870;
+}
+
+#giftBox {
+    font-size: 80px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    animation: giftBounce 1.5s infinite;
+}
+
+@keyframes giftBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+#giftMessage {
+    background: #fff0f6;
+    padding: 25px;
+    border-radius: 20px;
+    max-width: 500px;
+    margin: 20px auto;
+    box-shadow: 0 5px 20px #e8a6bb;
+}
+.video-section {
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    box-sizing: border-box;
+    color: #c23870;
+}
+
+.video-section video {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #e8a6bb;
+}
+.video-section {
+    width: 100%;
+    max-width: 650px;
+    min-width: 0;
+    margin: 30px auto;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.video-section video {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 20px;
+}
+
+#final-surprise {
+    position: relative;
+    min-height: 100vh;
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        #ffe0eb,
+        #fff0f5,
+        #fbd0df
+    );
+    font-family: Georgia, serif;
+}
+
+.final-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+    animation: appear 2s ease;
+}
+
+.heart {
+    font-size: 65px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.small-heading {
+    color: #b34b70;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+.final-content h1 {
+    color: #a52d59;
+    font-size: clamp(35px, 7vw, 55px);
+    margin: 20px 0;
+    text-shadow: 0 0 15px #fff;
+}
+
+.final-content h2 {
+    color: #bd5478;
+    font-size: 23px;
+}
+
+.flower {
+    font-size: 35px;
+    margin: 25px;
+}
+
+.final-message {
+    color: #704052;
+    font-size: 18px;
+    line-height: 2;
+    margin: 25px auto;
+}
+
+.love-text {
+    color: #d6336c !important;
+    animation: glow 2s infinite alternate;
+}
+
+.forever {
+    color: #91435f;
+    font-style: italic;
+    font-size: 19px;
+    margin: 20px;
+}
+
+#final-surprise button {
+    margin-top: 25px;
+    padding: 16px 30px;
+    border: none;
+    border-radius: 40px;
+    background: #d6336c;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #e9a0ba;
+    transition: 0.3s;
+}
+
+#final-surprise button:hover {
+    transform: scale(1.08);
+    background: #a52d59;
+}
+
+#hidden-message {
+    display: none;
+    color: #a52d59;
+    font-size: 22px;
+    line-height: 1.8;
+    margin-top: 30px;
+    animation: appear 1.5s ease;
+}
+
+.petal {
+    position: absolute;
+    top: -30px;
+    z-index: 1;
+    pointer-events: none;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px #ffb6c1;
+    }
+    to {
+        text-shadow: 0 0 20px #ff69b4;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .final-message {
+        font-size: 16px;
+    }
+
+    .final-content h2 {
+        font-size: 19px;
+    }
+}
